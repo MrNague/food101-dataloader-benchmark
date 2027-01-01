@@ -252,3 +252,7 @@ The exact cause of the custom DataLoader's scaling plateau on Food-101 has not b
 
 Bachelor Project complement — DFKI
 Summer Semester 2026
+
+## License
+
+Code: [MIT](LICENSE). The Food-101 images are not included and keep their own terms.
